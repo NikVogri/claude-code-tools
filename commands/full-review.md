@@ -35,6 +35,12 @@ If a reviewer fails or finds nothing, the subagent must say so. Do not stop the 
 - If merged items have different severities, use the highest one.
 - If merged items have different fixes, keep the clearest one, or combine them in one short line.
 
+Map other severity scales like this:
+
+- (1-10): 10,9 -> Critical, 8,7,6 -> High, 5,4,3 -> Medium, 2,1 -> Low
+- ponytail groups: Must fix -> High (Critical if it breaks something), Should fix -> Medium, Nice to have -> Low
+- Any other scale: use the closest level from the severity key in Step 3.
+
 ## Step 3: Show the table
 
 Sort by severity (critical first), then by file.

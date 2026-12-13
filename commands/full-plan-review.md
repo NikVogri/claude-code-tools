@@ -11,7 +11,7 @@ If no plan file is given, use the most recently changed file in `.claude/plans/`
 
 ## Step 1: Run the reviewers
 
-Start 3 subagents in ONE message, so they run at the same time.
+Start all subagents in ONE message, so they run at the same time.
 Each subagent runs one command and passes the plan file path to it:
 
 1. `/plan-review`
